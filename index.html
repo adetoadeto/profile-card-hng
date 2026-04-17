@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="./index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+</head>
+
+<body>
+    <main class="profile-card" data-testid="test-profile-card">
+        <section class="profile-card-heading">
+            <div class="profile-card-heading__picture"><img src="./imgs/hng-profile-pic.png" alt="profile picture" data-testid="test-user-avatar"></div>
+            <div class="profile-card-heading__info">
+                <h2 data-testid="test-user-name" aria-label="profile name">Adeto Oluwatomi</h2>
+                <p>Frontend Developer</p>
+            </div>
+        </section>
+
+        <hr>
+
+        <section class="profile-card-content">
+            <p class="profile-card-content__bio" data-testid="test-user-bio">
+                <strong>Bio:</strong>
+                A frontend developer with an eye for aesthetic
+                designs and
+                a flare for creating
+                solution based websites.
+            </p>
+            <p class="profile-card-content__hobbies" data-testid="test-user-hobbies">
+                <strong>Hobbies: </strong>
+                <span>Watching documentaries</span> <span>Listening to intellectuals</span>
+            </p>
+            <p class="profile-card-content__dislikes" data-testid="test-user-dislikes"> <strong>Dislikes: </strong>
+                <span>Being asked for dislikes</span>
+            </p>
+            <p class="profile-card-content__socials" data-testid="test-user-social-links">
+                <strong>Socials:</strong>
+                <a href="https://github.com/adetoadeto/" data-testid="test-user-social-github" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
+            </p>
+        </section>
+
+        <hr>
+
+        <footer>
+            <p><i class="fa-regular fa-calendar-days"></i> <span class="date"></span></p>
+            <p data-testid="test-user-time"><i class="fa-regular fa-clock"></i><span class="time"></span></p>
+        </footer>
+    </main>
+    <script src="./index.js"></script>
+</body>
+
+</html>
