@@ -156,14 +156,18 @@ footer span {
     margin-left: 0.5rem;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 1024px) {
     body {
         padding: 4rem;
+        align-items: start;
     }
 
     .profile-card {
         width: 90%;
     }
+}
+
+@media (max-width: 768px) {
 
     .profile-card-content__hobbies span,
     .profile-card-content__dislikes span {

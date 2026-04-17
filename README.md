@@ -4,7 +4,7 @@ A profile card that displays a user's basic information
 
 ## How to Run the App
 
-- Visit 
+- Visit https://profile-card-hng-kappa.vercel.app/
 
 ## Technologies Used
 
